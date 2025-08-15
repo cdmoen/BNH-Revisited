@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Author" content="Colin Moen">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+
+    <title>Bear, Hunter, Ninja</title>
+</head>
+
+<body>
+    <div id="grid">
+        <div id="middle-center">
+            <h2>Bear, Ninja, Hunter</h2>
+            <p>Play against the Computer!</p>
+            <ul>
+                <li>The Hunter beats the Bear</li>
+                <li>The Bear beats the Ninja</li>
+                <li>And the Ninja beats the Hunter</li>
+            </ul>
+            <p class="click">Click a button below to select your choice.</p>
+            <hr>
+            <div class="button-row" id="button-row">
+                <button id="Bear">Bear</button>
+                <button id="Ninja">Ninja</button>
+                <button id="Hunter">Hunter</button>
+            </div>
+            <hr>
+            <div id="results" style="display: none">
+                <div class="winner-box">
+                    <p id="player"></p>
+                    <p id="computer"></p>
+                    <p id="winner"></p>
+                </div>
+                <p id="player-wins"></p>
+                <p id="computer-wins"></p>
+                <p id="ties"></p>
+                <hr class="lower-hr">
+                <button id="play-again">Play Again?</button>
+                <hr class="lower-hr">
+            </div>
+
+            <script type="text/javascript" src="js/script.js"></script>
+
+</body>
+
+</html>
